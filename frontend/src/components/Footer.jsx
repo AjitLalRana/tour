@@ -13,7 +13,7 @@ const Footer = () => {
     support: [
       { name: 'Help Center', href: '#' },
       { name: 'Contact Us', href: '#' },
-      { name: 'Privacy Policy', href: '#' },
+      { name: 'Privacy Policys', href: '#' },
       { name: 'Terms of Service', href: '#' },
     ],
     travel: [
